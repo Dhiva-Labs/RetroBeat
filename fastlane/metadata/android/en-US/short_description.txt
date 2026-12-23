@@ -1,0 +1,1 @@
+Fully offline local music player with equalizer and a WMP-style Retro mode.

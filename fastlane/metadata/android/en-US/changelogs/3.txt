@@ -1,0 +1,1 @@
+Maintenance release: updated build dependencies. No change to the Android features.
