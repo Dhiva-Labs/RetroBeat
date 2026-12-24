@@ -255,6 +255,19 @@ Android gates the audio-waveform API behind it. See [PRIVACY.md](PRIVACY.md).
   Now Playing on macOS) — `audio_service` is mobile-only, so `RetroBeatAudioHandler`
   runs standalone on desktop and there is no OS media session to plug it into yet
 
+## Community
+
+Dhiva Labs runs a Discord for the apps in this org. Release announcements, bug
+reports, and beta invites all go there, and it is the fastest way to reach me
+about something that is broken.
+
+**[Join the Discord](https://discord.gg/INVITE-CODE)**
+
+Play Store beta tests are posted there too. Google requires 12 testers opted in
+for 14 days before an app can reach production, which is a genuine obstacle when
+there is no company behind the app — so if you install a beta and leave it on
+your phone for a fortnight, that is a real favour and it is appreciated.
+
 ## Contributing
 
 Issues and pull requests are welcome. CI runs `dart format`, `flutter analyze`
